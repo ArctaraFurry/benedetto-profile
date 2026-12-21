@@ -3,15 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>〈활주로 라운지의 에메랄드 성좌〉 — 베네데토 (Benedetto)</title>
+  <title>ARCADIA EDITION — 베네데토 (Benedetto) CHARACTER PROFILE</title>
   <style>
     :root {
       --bg: #0b1410;
       --panel: #12201a;
+      --panel-2: #0f1b15;
       --accent: #3ddc97;
       --accent-dim: #1f7a55;
       --text: #e6f2ec;
       --muted: #9fb8ab;
+      --gold: #c9b458;
     }
 
     * {
@@ -39,6 +41,17 @@
       padding-bottom: 32px;
       border-bottom: 1px solid var(--accent-dim);
       margin-bottom: 40px;
+    }
+
+    .edition {
+      display: inline-block;
+      font-size: 0.78rem;
+      letter-spacing: 0.18em;
+      color: var(--accent);
+      border: 1px solid var(--accent-dim);
+      border-radius: 999px;
+      padding: 4px 14px;
+      margin-bottom: 14px;
     }
 
     header h1 {
@@ -73,10 +86,49 @@
       border-bottom: 1px dashed rgba(61, 220, 151, 0.25);
     }
 
-    section p {
+    dl.profile {
+      margin: 0;
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      gap: 8px 16px;
+      font-size: 1rem;
+    }
+
+    dl.profile dt {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    dl.profile dd {
       margin: 0;
       color: var(--text);
-      font-size: 1rem;
+    }
+
+    ul.features {
+      margin: 0;
+      padding-left: 1.2em;
+    }
+
+    ul.features li {
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    ul.features li::marker {
+      color: var(--accent);
+    }
+
+    pre.data-block {
+      margin: 0;
+      background: var(--panel-2);
+      border: 1px solid rgba(61, 220, 151, 0.2);
+      border-radius: 10px;
+      padding: 18px 20px;
+      overflow-x: auto;
+      font-family: "JetBrains Mono", "Consolas", "Courier New", monospace;
+      font-size: 0.88rem;
+      line-height: 1.7;
+      color: #b9e6cf;
     }
 
     footer {
@@ -96,45 +148,76 @@
       section {
         padding: 22px 20px;
       }
+      dl.profile {
+        grid-template-columns: 1fr;
+        gap: 2px 0;
+      }
+      dl.profile dt {
+        margin-top: 10px;
+      }
     }
   </style>
 </head>
 <body>
   <div class="wrap">
     <header>
-      <h1>📖 〈활주로 라운지의 에메랄드 성좌〉<br>— 베네데토 (Benedetto) 5부작</h1>
-      <p>에메랄드스모키성광룡족 · 〈박쥐 특수편대〉</p>
+      <span class="edition">ARCADIA EDITION — CHARACTER PROFILE (2/2)</span>
+      <h1>🐉 베네데토 (Benedetto)</h1>
+      <p>〈스틸 베일〉 · 〈박쥐 특수편대〉 야간 성좌 항법·공중 정찰 요원</p>
     </header>
 
     <main>
       <section>
-        <h2>[상편] 전술 조끼를 벗은 밤</h2>
-        <p>초승달이 뜬 〈박쥐 특수편대〉 옥상 유리 라운지. 야간 비행을 막 마친 에메랄드스모키성광룡족 베네데토는 전술 조끼와 헬멧을 소파 팔걸이 옆에 대충 벗어 던진 채, 상탈 차림으로 가죽 소파에 푹 기대앉았다. 오토만 위로 맨발을 뻗어 은빛 발가락 반지 낀 발바닥을 드러내며 한 손으로 입을 가리고 길게 하품하는 사이, 날개 안쪽의 에메랄드 성좌 문양이 라운지 조명과 어우러져 은은히 반짝였다.</p>
+        <h2>기본 정보</h2>
+        <dl class="profile">
+          <dt>이름</dt>
+          <dd>베네데토 (Benedetto)</dd>
+
+          <dt>소속</dt>
+          <dd>〈스틸 베일〉 · 〈박쥐 특수편대 (Night-Bat Special Squadron)〉 야간 성좌 항법·공중 정찰 요원</dd>
+
+          <dt>종족</dt>
+          <dd>에메랄드스모키성광룡족 (Emerald Smoky Starlight Dragon)</dd>
+
+          <dt>성별</dt>
+          <dd>수컷</dd>
+
+          <dt>나이</dt>
+          <dd>24세</dd>
+
+          <dt>체격</dt>
+          <dd>키 165cm · 몸무게 55kg · 체지방률 9% · BMI 20.2</dd>
+        </dl>
       </section>
 
       <section>
-        <h2>[중편] 구름 위 성좌 항법</h2>
-        <p>GPS와 레이더가 모두 먹통이 되는 극한의 전파 방해 구역에 투입된 날, 베네데토는 날개 안쪽의 성좌 문양을 밤하늘의 실제 별자리와 공명시켜 정확한 침투 항로를 짚어 냈다. 그의 초록빛 성좌 궤적을 따라 뒤이어 날아든 오타비오·지롤라모와 223cm 요원들은 단 한 치의 오차도 없이 목표 상공에 도달했다.</p>
+        <h2>외형 특징</h2>
+        <ul class="features">
+          <li>선명한 딥 에메랄드 비늘과 날개 안쪽에 초록빛 별자리 성좌가 빛나는 스모키 박쥐날개</li>
+          <li>맑은 골든 그린 눈동자, 왼쪽 귀의 은빛 피어싱, 9% 상탈 근육과 전술 카고 팬츠</li>
+          <li>오토만 위로 뻗은 맨발의 예쁜 발바닥과 은빛 발가락 반지</li>
+        </ul>
       </section>
 
       <section>
-        <h2>[하편] 223cm 요원들과 나란한 휴식</h2>
-        <p>복귀 후 샤워를 마친 베네데토가 라운지 소파에 자리를 잡자, 늘 말없이 하품만 하는 223cm 요원들도 옆 소파에 나란히 기대앉았다. 아무도 말을 꺼내지 않았지만, 서로 입을 가리고 하품하며 오토만에 발을 올리는 그 느긋한 공기만으로도 충분한 연대감이 흘렀다.</p>
+        <h2>성격</h2>
+        <p>임무를 마치고 라운지에만 들어오면 전술 조끼를 벗어 던지고 소파에 널브러지는 자유로운 영혼. 말수가 적은 223cm 선후배들 사이에서도 눈치 보지 않고 편안히 하품을 즐긴다.</p>
       </section>
 
       <section>
-        <h2>[외전 1] 발가락 반지와 커피 한 잔</h2>
-        <p>지롤라모가 건네준 따뜻한 머그잔을 테이블에 올려둔 베네데토는, 은빛 발가락 반지가 반짝이는 발을 꼼지락거리며 창밖 활주로의 유도등을 구경했다. 오늘 밤은 출격 대기도 없는 완전한 꿀휴식이었다.</p>
-      </section>
-
-      <section>
-        <h2>[외전 2] 다음 출격을 기다리며</h2>
-        <p>창밖으로 얇은 새벽 안개가 깔릴 무렵, 베네데토는 날개를 가볍게 털어 성좌 빛을 가라앉히고 소파 쿠션에 머리를 기댔다. "자, 조금만 눈 붙이고 내일도 날아 볼까." 나른한 혼잣말과 함께 라운지의 밤이 깊어 갔다.</p>
+        <h2>CHARACTER DATA</h2>
+        <pre class="data-block">[ CHARACTER DATA ]
+NAME   : Benedetto (베네데토)
+AGE    : 24
+HEIGHT : 165cm / WEIGHT : 55kg / BF : 9% / BMI : 20.2
+SPECIES: Emerald Smoky Starlight Dragon (Night-Bat Squad)
+EYES   : Golden Green
+TRAIT  : Starlight Constellation Wings, Yawning, Shirtless, Silver Toe Rings</pre>
       </section>
     </main>
 
     <footer>
-      〈활주로 라운지의 에메랄드 성좌〉 — 베네데토 (Benedetto) 5부작
+      ARCADIA EDITION — 베네데토 (Benedetto) CHARACTER PROFILE (2/2)
     </footer>
   </div>
 </body>
